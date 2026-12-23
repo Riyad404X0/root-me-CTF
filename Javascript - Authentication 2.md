@@ -11,7 +11,8 @@ and when we opne we see js code
 <img width="1599" height="778" alt="3" src="https://github.com/user-attachments/assets/c03493ac-41bd-4fcb-9b1a-b16670620fe1" />
 let's breaks down the code 
 
-        for (i = 0; i < TheLists.length; i++)
+    var TheLists = ["GOD:HIDDEN"];
+    for (i = 0; i < TheLists.length; i++)
     {
         if (TheLists[i].indexOf(username) == 0)
         {
@@ -23,4 +24,17 @@ let's breaks down the code
                 alert("Vous pouvez utiliser ce mot de passe pour valider ce challenge (en majuscules) / You can use this password to validate this challenge (uppercase)");
 
 
+for (i = 0; i < TheLists.length; i++) is will do loop for 10 time 
+ 
+var TheSplit = TheLists[i].split(":"); is will split  TheLists for 2 part by :
+
+ var TheUsername = TheSplit[0];
+the first part is for username and we can see in if (username == TheUsername
+
+ var ThePassword = TheSplit[1]; the secnd part is for password ;as wee see in if password == ThePassword
+
+  var TheLists = ["GOD:HIDDEN"] and this list is split for two part GOD is for username and HIDDEN for password
+
+  Done!
+ 
 
