@@ -16,7 +16,15 @@ let's breaks down the code
 
 
     pass = '%63%70%61%73%62%69%65%6e%64%75%72%70%61%73%73%77%6f%72%64';
-this pass var is likely encoded but we don't know what type is it 
+this pass var is likely encoded but we don't know what type is it , we need to copy pass var and go to CyberChef website 
+
+https://gchq.github.io/CyberChef/
+
+and use The Magic operation 
+
+and we get password is : cpasbiendurpassword
+
+Done!
 
 
 
