@@ -13,6 +13,12 @@ is JavaScript Obfuscation
 
 and to read this will take a lot of time so let put this into console ,we get this
 <img width="1599" height="780" alt="3" src="https://github.com/user-attachments/assets/e57072ef-c1be-41c7-bfe8-f7df7fc881d0" />
-and is function to do this input box ,prompt windo
+and is function to do this input box ,prompt windo 
 
+to read what is inside function we need to rmove () from function
+<img width="1599" height="769" alt="4" src="https://github.com/user-attachments/assets/91d3a116-2560-48e1-bc25-e714a957b874" />
+
+password is : toto123lol
+
+Done!
 
