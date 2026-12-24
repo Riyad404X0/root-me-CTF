@@ -13,7 +13,10 @@ let's breaks down the code
               h = window.prompt('Entrez le mot de passe / Enter password');
               if(h == unescape(pass)) {
                   alert('Password accepté, vous pouvez valider le challenge avec ce mot de passe.\nYou an validate the challenge using this pass.');
-                  
+
+
+    pass = '%63%70%61%73%62%69%65%6e%64%75%72%70%61%73%73%77%6f%72%64';
+this pass var is likely encoded but we don't know what type is it 
 
 
 
