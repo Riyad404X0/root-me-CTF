@@ -20,7 +20,7 @@ this pass var is likely encoded but we don't know what type is it , we need to c
 
 https://gchq.github.io/CyberChef/
 
-and use The Magic operation 
+and use The Magic operation and is url-encode
 
 and we get password is : cpasbiendurpassword
 
