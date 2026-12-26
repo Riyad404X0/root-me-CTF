@@ -3,3 +3,10 @@
 # Category : web exploitation
 # Challenge Name : Javascript - Webpack
 # get password
+we have this website her for ducks and Challenge Name is Javascript - Webpack
+<img width="1596" height="721" alt="1" src="https://github.com/user-attachments/assets/1699aab3-86dc-49a5-a2fc-f5d27cb562e0" />
+
+Webpack is a tool that takes your application’s dependencies and bundles them into static files optimized for web browsers. It helps manage and transform resources, improving load times and scalability
+
+and we need take look at source page and will see thre is css file and js files 
+<img width="1599" height="778" alt="2" src="https://github.com/user-attachments/assets/8dd6f1c9-6cb0-42cc-a37f-2460a1c1a7cc" />
