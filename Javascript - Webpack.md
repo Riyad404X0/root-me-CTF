@@ -10,3 +10,4 @@ Webpack is a tool that takes your application’s dependencies and bundles them 
 
 and we need take look at source page and will see thre is css file and js files 
 <img width="1599" height="778" alt="2" src="https://github.com/user-attachments/assets/8dd6f1c9-6cb0-42cc-a37f-2460a1c1a7cc" />
+and let's take look inside app.a92c5074dafac0cb6365.js file 
