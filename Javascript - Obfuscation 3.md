@@ -27,3 +27,11 @@ and will get hint String["fromCharCode"] is function
 String.fromCharCode()
 
 is will convert from decimal to string
+
+and when we excute in console 
+<img width="1599" height="778" alt="3" src="https://github.com/user-attachments/assets/008f0788-01ab-4e7a-bf7f-49bb6ecb9e44" />
+
+we get password is : 786OsErtk12
+
+Done!
+
