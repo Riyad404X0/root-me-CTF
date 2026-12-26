@@ -19,3 +19,11 @@ is Hex code
 and when we convert from hex to text we get 
 
 55,56,54,79,115,69,114,116,107,49,50
+<img width="1599" height="780" alt="2" src="https://github.com/user-attachments/assets/639009e5-9443-4ad2-b266-4b6d127ccf67" />
+
+and is numbers and also is decimal 
+and will get hint String["fromCharCode"] is function  
+
+String.fromCharCode()
+
+is will convert from decimal to string
