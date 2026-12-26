@@ -8,3 +8,6 @@ and thay went us to input password
 
 let's take look at source page 
 <img width="1599" height="760" alt="1" src="https://github.com/user-attachments/assets/c3e90182-451c-4468-a6e2-c2d1c649f3d9" />
+will see
+
+      String["fromCharCode"]            (dechiffre("\x35\x35\x2c\x35\x36\x2c\x35\x34\x2c\x37\x39\x2c\x31\x31\x35\x2c\x36\x39\x2c\x31\x31\x34\x2c\x31\x31\x36\x2c\x31\x30\x37\x2c\x34\x39\x2c\x35\x30"));
